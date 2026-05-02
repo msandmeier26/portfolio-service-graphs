@@ -1,0 +1,23 @@
+# Build outputs
+build/
+out/
+
+# vcpkg downloads
+vcpkg_installed/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+
+# Object files
+*.o
+*.a
+*.so
+*.dylib
