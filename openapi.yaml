@@ -1,8 +1,8 @@
 openapi: 3.0.3
 info:
-  title: Service Template
+  title: Portfolio Graphs Service
   version: 0.1.0
-  description: Template for C++ microservices in the portfolio project
+  description: Graph algorithms — shortest path, traversal, MST.
 servers:
   - url: http://localhost:8080
 paths:
