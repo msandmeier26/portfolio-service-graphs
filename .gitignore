@@ -21,3 +21,4 @@ Thumbs.db
 *.a
 *.so
 *.dylib
+build-wasm/

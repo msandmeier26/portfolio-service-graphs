@@ -1,0 +1,211 @@
+{
+  "edgeStepsFromStart": [
+    {
+      "from": "A",
+      "to": "D",
+      "weight": 1
+    },
+    {
+      "from": "D",
+      "to": "E",
+      "weight": 1
+    }
+  ],
+  "vertexStepsFromStart": [
+    "A",
+    "D",
+    "E"
+  ],
+  "vertexTraces": {
+    "A": [
+      "A",
+      "D",
+      "E"
+    ],
+    "B": [
+      "B",
+      "C",
+      "E",
+      "D",
+      "A"
+    ],
+    "C": [
+      "C",
+      "E",
+      "D",
+      "A"
+    ],
+    "D": [
+      "D",
+      "A",
+      "E"
+    ],
+    "E": [
+      "E",
+      "D",
+      "A"
+    ],
+    "F": [
+      "F",
+      "G",
+      "B",
+      "C",
+      "E",
+      "D",
+      "A"
+    ],
+    "G": [
+      "G",
+      "B",
+      "C",
+      "E",
+      "D",
+      "A"
+    ]
+  },
+  "edgeTraces": {
+    "A": [
+      {
+        "from": "A",
+        "to": "D",
+        "weight": 1
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "weight": 1
+      }
+    ],
+    "B": [
+      {
+        "from": "B",
+        "to": "C",
+        "weight": 1
+      },
+      {
+        "from": "C",
+        "to": "E",
+        "weight": 1
+      },
+      {
+        "from": "E",
+        "to": "D",
+        "weight": 1
+      },
+      {
+        "from": "D",
+        "to": "A",
+        "weight": 1
+      }
+    ],
+    "C": [
+      {
+        "from": "C",
+        "to": "E",
+        "weight": 1
+      },
+      {
+        "from": "E",
+        "to": "D",
+        "weight": 1
+      },
+      {
+        "from": "D",
+        "to": "A",
+        "weight": 1
+      }
+    ],
+    "D": [
+      {
+        "from": "D",
+        "to": "A",
+        "weight": 1
+      },
+      {
+        "from": "D",
+        "to": "E",
+        "weight": 1
+      }
+    ],
+    "E": [
+      {
+        "from": "E",
+        "to": "D",
+        "weight": 1
+      },
+      {
+        "from": "D",
+        "to": "A",
+        "weight": 1
+      }
+    ],
+    "F": [
+      {
+        "from": "F",
+        "to": "G",
+        "weight": 1
+      },
+      {
+        "from": "G",
+        "to": "B",
+        "weight": 1
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "weight": 1
+      },
+      {
+        "from": "C",
+        "to": "E",
+        "weight": 1
+      },
+      {
+        "from": "E",
+        "to": "D",
+        "weight": 1
+      },
+      {
+        "from": "D",
+        "to": "A",
+        "weight": 1
+      }
+    ],
+    "G": [
+      {
+        "from": "G",
+        "to": "B",
+        "weight": 1
+      },
+      {
+        "from": "B",
+        "to": "C",
+        "weight": 1
+      },
+      {
+        "from": "C",
+        "to": "E",
+        "weight": 1
+      },
+      {
+        "from": "E",
+        "to": "D",
+        "weight": 1
+      },
+      {
+        "from": "D",
+        "to": "A",
+        "weight": 1
+      }
+    ]
+  },
+  "visitOrder": [
+    "A",
+    "D",
+    "E",
+    "B",
+    "C",
+    "F",
+    "G"
+  ]
+}
